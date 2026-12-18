@@ -5,45 +5,35 @@ Welcome to the Exam Scheduler project wiki!
 
 ## Project Overview
 
-Exam Scheduler is a standalone desktop application designed to help the Student Affairs office generate conflict-free exam schedules.
-
-The application uses classroom capacities, course information, exam durations, and student registration data to generate exam schedules while satisfying predefined scheduling constraints.
+Exam Scheduler is a standalone desktop application designed to help the Student Affairs office automatically generate conflict-free exam schedules based on classroom capacities, exam durations, and student registrations.
 
 ## Key Features
 
-- Import and validate classroom, course, and student registration data.
-- Configure exam days, slots per day, and slot duration.
-- Automatically generate exam schedules.
-- Prevent student exam conflicts and classroom double-booking.
-- Ensure at least one free slot between a student's exams on the same day.
-- Limit each student to a maximum of two exams per day.
-- Support multi-slot exams and multiple classroom assignments.
-- View schedules by classroom, student, course, or day.
-- Operate without an internet connection or an external database.
+- CSV data import and validation.
+- Configurable exam period and slot duration.
+- Automatic exam scheduling with hard constraint validation.
+- Multi-slot exams and multiple classroom assignments.
+- Schedule filtering by classroom, student, course, or day.
+- Built-in user manual and error handling.
+- Offline operation without an external database.
 
 ## Wiki Contents
 
 | Page | Description |
 | --- | --- |
-| [Installation & Setup](Installation-&-Setup) | Installation and execution instructions |
-| [User Guide](User-Guide) | Step-by-step application usage |
-| [Input File Formats](Input-File-Formats) | Expected input formats and examples |
-| [Requirements](Requirements) | Functional and non-functional requirements |
-| [Software Architecture](Software-Architecture) | System architecture and UML diagrams |
-| [Scheduling Algorithm](Scheduling-Algorithm) | Scheduling and classroom allocation logic |
-| [Scheduling Constraints](Scheduling-Constraints) | Hard constraints and validation rules |
-| [Testing & Results](Testing-&-Results) | Test cases and results |
-| [Troubleshooting](Troubleshooting) | Common errors and solutions |
+| [Installation & Setup](Installation-&-Setup) | Installation, build, and execution instructions |
+| [User Guide](User-Guide) | Application usage and input file formats |
+| [Software Architecture](Software-Architecture) | System structure and technologies |
+| [Scheduling Algorithm](Scheduling-Algorithm) | Scheduling logic, constraints, and classroom allocation |
+| [Testing & Results](Testing-&-Results) | Test results and current limitations |
 
 ## Project Team
 
-| Team Member |
-| --- |
-| Şilan ATÇI |
-| Burak ÇALIŞKAN |
-| Beray KAYA |
-| Duru Eda CAN |
-| Alp PARLAK |
+- Şilan ATÇI
+- Burak ÇALIŞKAN
+- Beray KAYA
+- Duru Eda CAN
+- Alp PARLAK
 
 ## Academic Information
 
@@ -53,4 +43,3 @@ The application uses classroom capacities, course information, exam durations, a
 - **Instructor:** Asst. Prof. Dr. İlker KORKMAZ
 - **Semester:** Fall 2026–2027
 - **Team:** Section 2 – Team 6
-

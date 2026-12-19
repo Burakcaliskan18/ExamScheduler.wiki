@@ -39,9 +39,18 @@ Manual testing was performed to evaluate the graphical user interface, input val
 
 Input file integrity was verified by comparing SHA-256 hash values before and after schedule generation. No changes were detected.
 
+
 ## Windows Compatibility
 
-Windows compatibility, installer functionality, and execution without a separate Java installation are pending final verification.
+| Test | Result |
+| --- | --- |
+| Windows 11 (64-bit) compatibility | Passed |
+| Installer functionality | Passed |
+| Application launch | Passed |
+| Bundled Java runtime verification | Passed |
+| Documentation installation | Passed |
+
+The application was successfully installed and launched on Windows 11 using the v1.1.0 setup file.
 
 ## Current Limitations
 
